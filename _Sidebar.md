@@ -2,4 +2,5 @@
 * [Home](https://github.com/Bay101/Battle-Ships/wiki)
 * [Team and Game Details](https://github.com/Bay101/Battle-Ships/wiki/Team-and-Game-Details)
 * [Gameplay Overview](https://github.com/Bay101/Battle-Ships/wiki/Gameplay-Overview)
+* [Game Screens and Flow](https://github.com/Bay101/Battle-Ships/wiki/Game-Screens-and-Flow)
 * [Gameplay](https://github.com/Bay101/Battle-Ships/wiki/Gameplay)
