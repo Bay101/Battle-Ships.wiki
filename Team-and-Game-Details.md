@@ -4,5 +4,5 @@
 * Heshan Pathirana
 * Quan Hoang Manh
 
-##Game Details
+## Game Details
 This is a Battle Ships Game
