@@ -5,3 +5,4 @@
 * [Game Screens and Flow](https://github.com/Bay101/Battle-Ships/wiki/Game-Screens-and-Flow)
 * [User Interface](https://github.com/Bay101/Battle-Ships/wiki/User-Interface)
 * [Gameplay](https://github.com/Bay101/Battle-Ships/wiki/Gameplay)
+* Assets
