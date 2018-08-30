@@ -5,7 +5,8 @@
 * [User Interface](https://github.com/Bay101/Battle-Ships/wiki/User-Interface)
 * [Gameplay](https://github.com/Bay101/Battle-Ships/wiki/Gameplay)
 * [Assets](https://github.com/Bay101/Battle-Ships/wiki/Assets)
-* [Code Documentation](https://github.com/Bay101/Battle-Ships/wiki/Code-Documentation)
+
 ### Other Documents
 * [List of Files](https://github.com/Bay101/Battle-Ships/wiki/List-of-Files)
 * [Bugs](https://github.com/Bay101/Battle-Ships/wiki/Bugs)
+* [Code Documentation](https://github.com/Bay101/Battle-Ships/wiki/Code-Documentation)
