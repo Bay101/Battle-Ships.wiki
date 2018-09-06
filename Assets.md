@@ -1,5 +1,9 @@
-The assets are primarily the tools and commands that we used to implement this game. 
-The main platform we recorded our work was through Github.
-To compile the code, we the run and build function was used. 
-
-To view any changes that has occurred, we would use get diff.
+The different assets that will be needed for the game would consist of the following:
+-	Music when the user has started the game
+-	Music when the user is in the Start Menu 
+-	Music when the user is playing the actual game
+-	Sound effects when the user presses an option
+-	Sound effects when playing the game i.e. explosions, misses and victories and defeats 
+-	Images of the different battleships
+-	Start menu image 
+-	Victory and Defeat images 
